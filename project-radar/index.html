@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A curated directory of independent software, apps, games and 3D tools. Discover the creators and visit their original projects.">
+  <meta name="theme-color" content="#f3f3ef">
+  <link rel="canonical" href="https://hustlenix.github.io/project-radar/">
+  <link rel="stylesheet" href="../styles.css">
+  <title>Project Radar — Hustlenix</title>
+  <style>
+    .radar-hero{background:#d9f7d6}
+    .radar-controls{display:grid;grid-template-columns:1fr;gap:14px;margin:24px 0}
+    .search{width:100%;font:inherit;border:3px solid #111;background:#fff;padding:13px 14px;box-shadow:4px 4px 0 #111}
+    .filters{display:flex;gap:9px;flex-wrap:wrap}
+    .filter{border:2px solid #111;background:#fff;padding:8px 13px;font:inherit;font-weight:900;cursor:pointer;box-shadow:3px 3px 0 #111}
+    .filter[aria-pressed="true"]{background:#ffd84d}
+    .results-line{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;font-weight:900;margin:20px 0 10px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .project-card{background:#fff;border:3px solid #111;box-shadow:5px 5px 0 #111;padding:21px;display:flex;flex-direction:column;min-height:245px}
+    .project-card[hidden]{display:none}
+    .project-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+    .project-card h2{font-size:22px;margin:10px 0 4px;line-height:1.12}
+    .creator{font-size:13px;font-weight:900;color:#555;margin:0}
+    .category{display:inline-block;border:2px solid #111;background:#cfe8ff;padding:3px 8px;font-size:11px;font-weight:900;text-transform:uppercase;letter-spacing:.07em}
+    .project-card p.desc{font-size:15px;line-height:1.55;margin:13px 0 18px}
+    .project-links{display:flex;gap:13px;flex-wrap:wrap;margin-top:auto;padding-top:10px;border-top:2px solid #111}
+    .project-links a{font-weight:900;font-size:13px}
+    .notice{border:2px solid #111;background:#fff3a8;padding:16px 18px;margin:22px 0}
+    .empty{grid-column:1/-1;border:3px dashed #111;padding:30px;background:#fff;text-align:center}
+    .section-label{font-size:12px;text-transform:uppercase;letter-spacing:.12em;font-weight:900}
+    @media(max-width:760px){.project-grid{grid-template-columns:1fr}.project-card{min-height:0}}
+  </style>
+</head>
+<body>
+<div class="site">
+  <header class="topbar">
+    <a class="brand" href="../">HUSTLENIX</a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="../">Home</a>
+      <a href="./" aria-current="page">Project Radar</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero radar-hero">
+      <p class="eyebrow">Independent project discovery</p>
+      <h1>Good projects deserve to be found.</h1>
+      <p class="lede">A growing directory of independent software, apps, games and 3D tools discovered in student showcases and indie developer communities. We point people to the original creators and their original work.</p>
+      <p><strong>Curated by Hustlenix.</strong> Built to help curious people discover projects—and help creators reach a wider audience.</p>
+    </section>
+
+    <section aria-label="Search and filter projects">
+      <div class="radar-controls">
+        <input class="search" id="search" type="search" placeholder="Search projects, creators or technologies..." aria-label="Search projects">
+        <div class="filters" role="group" aria-label="Filter by category">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="Software" aria-pressed="false">Software</button>
+          <button class="filter" type="button" data-filter="Apps" aria-pressed="false">Apps</button>
+          <button class="filter" type="button" data-filter="Games" aria-pressed="false">Games</button>
+          <button class="filter" type="button" data-filter="3D Assets" aria-pressed="false">3D Assets</button>
+        </div>
+      </div>
+      <div class="results-line">
+        <span id="result-count">24 projects</span>
+        <span class="small">First collection · 18 Dec 2026</span>
+      </div>
+      <div class="project-grid" id="project-grid">
+        <article class="project-card" data-category="Games" data-search="basically every modded terraria boss mitvteo bullet hell boss fight terraria">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>Basically Every (Modded) Terraria Boss</h2><p class="creator">by @mitvteo</p>
+          <p class="desc">A challenging bullet-hell boss-fight game inspired by modded Terraria bosses. The showcase notes that the core fight works, with some bugs and unfinished visual effects.</p>
+          <div class="project-links"><a href="https://github.com/mitvteo/basically-every-modded-terraria-boss" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Games" data-search="archmainia aqua frost byte rhythm game osu mania custom levels java">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>Archmainia</h2><p class="creator">by AquaFrostByte</p>
+          <p class="desc">A Java rhythm game inspired by lane-based music games, with custom levels and an in-progress osu! beatmap converter.</p>
+          <div class="project-links"><a href="https://github.com/AquaFrostByte/Archmainia" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="isotope go deR0R0 discord verification bot oauth2">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Isotope-go</h2><p class="creator">by @deR0R0</p>
+          <p class="desc">A Discord verification bot for student guilds that uses an OAuth2 flow to connect and verify members across multiple servers.</p>
+          <div class="project-links"><a href="https://github.com/deR0R0/isotope-go" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="wisp hug0 Robert Z fantasy console engine C sharp graphics input sound mapping">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Wisp</h2><p class="creator">by Robert Z · @hhhug000</p>
+          <p class="desc">A C# fantasy console/engine with graphics, input, sprites, mapping and sound-effect APIs, plus downloadable releases.</p>
+          <div class="project-links"><a href="https://github.com/hhhug000/wisp" target="_blank" rel="noopener noreferrer">Original repository ↗</a><a href="https://github.com/hhhug000/wisp/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Games" data-search="cookingfighter apinguen godot goose cooking platformer roguelite">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>CookingFighter</h2><p class="creator">by @apinguen</p>
+          <p class="desc">An early Godot game prototype: play as a goose, fight enemies by reflecting bullets with a shield, and work toward a cooking/platformer roguelite concept.</p>
+          <div class="project-links"><a href="https://apinguen.itch.io/cookingfighter" target="_blank" rel="noopener noreferrer">Play ↗</a><a href="https://github.com/apinguen/cooking-fighter" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="mujoco cad simulator tornapart0 robotics CAD joints hinges reinforcement learning">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>MuJoCo CAD Simulator</h2><p class="creator">by taylan.abramson · @tornapart0</p>
+          <p class="desc">A CAD-style extension for MuJoCo that lets users assemble parts with joints and hinges, then explore physics simulation and reinforcement-learning workflows.</p>
+          <div class="project-links"><a href="https://github.com/tornapart0/mujocad" target="_blank" rel="noopener noreferrer">Original repository ↗</a><a href="https://github.com/tornapart0/mujocad/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Games" data-search="words in word alphadwastaken spelling bee word puzzle">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>Words In Word</h2><p class="creator">by AlphaD · @AlphaDwastaken</p>
+          <p class="desc">A spelling-bee-style word game: find as many words as possible using the letters in a longer supplied word.</p>
+          <div class="project-links"><a href="https://alphadwastaken.github.io/WordsInWord-project/" target="_blank" rel="noopener noreferrer">Play ↗</a><a href="https://github.com/AlphaDwastaken/WordsInWord-project" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="warning system trashcan edcmtynl Ectualito ESP32 ultrasonic sensor email">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Warning System for Trashcan</h2><p class="creator">by edcmtynl · @Ectualito</p>
+          <p class="desc">An ESP32-based bin-monitoring add-on using ultrasonic sensors and an email alert when the bin remains full.</p>
+          <div class="project-links"><a href="https://github.com/Ectualito/Warning_trashcan" target="_blank" rel="noopener noreferrer">Original repository ↗</a><a href="https://youtube.com/shorts/e878sR8PMvo" target="_blank" rel="noopener noreferrer">Demo video ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Games" data-search="sloom Xuan doom slack game turn based">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>Sloom</h2><p class="creator">by Xuan</p>
+          <p class="desc">A Doom-inspired, turn-based game that runs inside Slack, with controls and interface overlays designed for the slower interaction format.</p>
+          <div class="project-links"><a href="https://github.com/manjumusei-design/Sloom" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="hindsight MIXIDtheSilly time tracker ai agent attention hackatime">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Hindsight</h2><p class="creator">by mixid_mbb · @MIXIDtheSilly</p>
+          <p class="desc">A time tracker that distinguishes hands-on coding from time spent supervising an AI coding agent, pausing when the user is away.</p>
+          <div class="project-links"><a href="https://hindsight.mixidthesilly.dev" target="_blank" rel="noopener noreferrer">Website ↗</a><a href="https://github.com/MIXIDtheSilly/Hindsight" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="particle life ChromoXD c plus plus simulation shaders particles">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Particle Life</h2><p class="creator">by Chromo · @ChromoXD</p>
+          <p class="desc">A particle-life simulation where attractive and repulsive forces create life-like patterns, implemented in C++ with graphics shaders.</p>
+          <div class="project-links"><a href="https://github.com/ChromoXD/ParticleLife-Cpp-" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Apps" data-search="calendar reimagined kevin swiftui apple calendar eventkit iphone app">
+          <div class="project-top"><span class="category">Apps</span></div>
+          <h2>Calendar Reimagined</h2><p class="creator">by kevin · @kevinsstinc</p>
+          <p class="desc">A redesigned iPhone calendar interface built with SwiftUI and EventKit, supporting day views and adding events to Apple Calendar.</p>
+          <div class="project-links"><a href="https://github.com/kevinsstinc/calendar-remade" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="text compression TechNerd64 python compressor decompressor sha256">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Text Compression</h2><p class="creator">by TechNerd64</p>
+          <p class="desc">A Python utility for compacting text into encoded data, restoring it, and comparing output integrity with SHA-256 checksums.</p>
+          <div class="project-links"><a href="https://github.com/TechNerd64/Text-Compression" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="astravex AnnaBritTea satellite orbit simulator C++ gravity physics SDL3">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Astravex</h2><p class="creator">by AnnaBritTea · @Ana9917</p>
+          <p class="desc">An interactive satellite-orbit simulator using gravitational physics and Velocity Verlet integration, with adjustable simulation controls and orbital information.</p>
+          <div class="project-links"><a href="https://github.com/Ana9917/Astravex" target="_blank" rel="noopener noreferrer">Original repository ↗</a><a href="https://github.com/Ana9917/Astravex/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="flowchart runner hug0 JSON python flowcharts">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Flowchart Runner</h2><p class="creator">by hug0 · @hhhug000</p>
+          <p class="desc">A tool for writing flowcharts in a custom JSON format, rendering them as images and interpreting them in Python.</p>
+          <div class="project-links"><a href="https://github.com/hhhug000/Flowchart-Runner" target="_blank" rel="noopener noreferrer">Original repository ↗</a><a href="https://github.com/hhhug000/Flowchart-Runner/releases" target="_blank" rel="noopener noreferrer">Releases ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="bunk SHREX banking simulator python terminal local json account">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>$ BUNK</h2><p class="creator">by SHREX · @FOU-SHREX</p>
+          <p class="desc">A terminal-based banking simulator written in Python, with local JSON storage and features such as accounts, transfers and transaction history.</p>
+          <div class="project-links"><a href="https://github.com/FOU-SHREX/BUNK" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Apps" data-search="personal site Mirwx stories art characters worlds neocities">
+          <div class="project-top"><span class="category">Apps</span></div>
+          <h2>Personal Site</h2><p class="creator">by Mirwx · @CatsrAwesome133</p>
+          <p class="desc">A personal creative site collecting the creator's art, fictional worlds, characters, stories and project updates.</p>
+          <div class="project-links"><a href="https://mirwx.neocities.org" target="_blank" rel="noopener noreferrer">Visit site ↗</a><a href="https://github.com/CatsrAwesome133/MirwxSite/tree/crescent-portfolio" target="_blank" rel="noopener noreferrer">Source branch ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Games" data-search="godots life as a bum devvlogg860 Godot survival game">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>Godot's Life as a Bum</h2><p class="creator">by devvlogg860 · @foreachike</p>
+          <p class="desc">A small Godot survival game about keeping Godot fed, hydrated and entertained through a set of timed actions.</p>
+          <div class="project-links"><a href="https://foreachike.itch.io/godots-a-bum" target="_blank" rel="noopener noreferrer">Play ↗</a><a href="https://github.com/foreachike/game2" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="lackbot Mk1A Falcon Slackbot AI commands events replies">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>LackBot</h2><p class="creator">by Jolly Baguette · @Mk1A-Falcon</p>
+          <p class="desc">A Slack bot with commands, event responses, jokes, quotes and AI-powered briefings using multiple model providers.</p>
+          <div class="project-links"><a href="https://github.com/Mk1A-Falcon/LackBot" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Games" data-search="endgame board Praneel Shanmugam chess strategy board game">
+          <div class="project-top"><span class="category">Games</span></div>
+          <h2>Endgame Board</h2><p class="creator">by Praneel Shanmugam</p>
+          <p class="desc">A chess-like board game adaptation of a fictional game, with a larger board and additional pieces; some rules remain incomplete.</p>
+          <div class="project-links"><a href="https://daveandbustrer.github.io/endgame-board" target="_blank" rel="noopener noreferrer">Play ↗</a><a href="https://github.com/daveandbustrer/endgame-board" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Apps" data-search="mp3 web pixel Ojas music player website audio playlist">
+          <div class="project-top"><span class="category">Apps</span></div>
+          <h2>MP3 Web Pixel</h2><p class="creator">by Ojas · @OjasQwQ</p>
+          <p class="desc">A browser-based music player with playlist management, playback controls and support for adding local MP3 files.</p>
+          <div class="project-links"><a href="https://ojasqwq.github.io/MP3_Web_Pixel/" target="_blank" rel="noopener noreferrer">Open app ↗</a><a href="https://github.com/OjasQwQ/MP3_Web_Pixel" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="midify Ze file MIDI steganography encode decode visualizer">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>MIDIFY</h2><p class="creator">by Ze · @DeadZone-0</p>
+          <p class="desc">A tool that encodes files into MIDI data and decodes them again, with a MIDI player and piano-roll visualizer.</p>
+          <div class="project-links"><a href="https://deadzone-0.github.io/midify/" target="_blank" rel="noopener noreferrer">Try it ↗</a><a href="https://github.com/DeadZone-0/midify" target="_blank" rel="noopener noreferrer">Source ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="iirc arsenal4eva bash irc local network terminal chat">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>iirc</h2><p class="creator">by arsenal4eva</p>
+          <p class="desc">A tiny two-person terminal chat inspired by IRC, written in Bash and using netcat for local-network connections. The showcase notes that messages are not encrypted.</p>
+          <div class="project-links"><a href="https://github.com/arsenal4eva/iirc" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+        <article class="project-card" data-category="Software" data-search="picture metadata file storage PMFS zoard555 PNG iTXt metadata">
+          <div class="project-top"><span class="category">Software</span></div>
+          <h2>Picture Metadata File Storage</h2><p class="creator">by zoard555 · @zoardgodor</p>
+          <p class="desc">A utility for embedding a file inside a PNG image's iTXt metadata and extracting it later, with a stated 25 MiB input limit.</p>
+          <div class="project-links"><a href="https://github.com/zoardgodor/Picture-Metadata-file-storage" target="_blank" rel="noopener noreferrer">Original repository ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="notice">
+      <p class="section-label">Attribution & status</p>
+      <p><strong>These are creator-owned projects.</strong> This directory links to their original repositories and demos; it does not copy their source code, redistribute their builds, or claim authorship. Descriptions are short editorial summaries of a showcase snapshot supplied on 18 December 2026.</p>
+      <p>Links, availability, licences, security and project status have not all been independently audited. Inclusion is not an endorsement, partnership, or claim that a project is for sale. Contact the original creator for permission before reusing, modifying or commercialising their work.</p>
+      <p class="small">Independent community directory by Hustlenix. Not affiliated with Hack Club, Stardance, Pixl, GitHub, or the listed creators.</p>
+    </section>
+  </main>
+  <footer><span><strong>HUSTLENIX</strong> · Project Radar</span><span>Discover the people behind the projects.</span></footer>
+</div>
+<script>
+  const search = document.getElementById("search");
+  const cards = [...document.querySelectorAll(".project-card")];
+  const buttons = [...document.querySelectorAll(".filter")];
+  const count = document.getElementById("result-count");
+  let active = "all";
+  function update() {
+    const query = search.value.trim().toLowerCase();
+    let visible = 0;
+    for (const card of cards) {
+      const categoryMatch = active === "all" || card.dataset.category === active;
+      const textMatch = !query || (card.dataset.search + " " + card.innerText).toLowerCase().includes(query);
+      const show = categoryMatch && textMatch;
+      card.hidden = !show;
+      if (show) visible++;
+    }
+    count.textContent = visible + " of " + cards.length + " projects";
+  }
+  buttons.forEach(button => button.addEventListener("click", () => {
+    active = button.dataset.filter;
+    buttons.forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+    update();
+  }));
+  search.addEventListener("input", update);
+  update();
+</script>
+</body>
+</html>
